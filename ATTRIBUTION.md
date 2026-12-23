@@ -14,4 +14,6 @@ The trophy public endpoint returned HTTP 402 `DEPLOYMENT_DISABLED`; no disabled 
 
 A prior workflow failed before creating any jobs: GitHub's run page reported `Internal server error` with correlation ID `107ad576-27e7-4ef8-8ee4-b1c4506b1ec4`. The new pipeline avoids nested stats composite expansion by executing the exact pinned upstream action entry point with its production lockfile, `INPUT_FAIL_ON_ERROR=true`, and core `2.3.0`. It runs the official PHP streak CLI and Deno trophy CLI similarly. Every card is content-validated before a single publication commit; a generation error leaves the previous committed output intact. Local full-pipeline execution was verified with Node 24, PHP 8.3 and Deno 2.5.6. The streak upstream composer lock warns that its manifest has changed; locked production dependencies nevertheless install and generation succeeds.
 
+The header's RED lettering is set in Pirata One by Rodrigo Fuenzalida, outlined to a path and used under the SIL Open Font License 1.1. Full notice: `licenses/PirataOne-OFL.txt`.
+
 Retained, unused decorative assets remain for reversible prior section removals. They are not shown in the current README.
