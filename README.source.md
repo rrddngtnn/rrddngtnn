@@ -9,7 +9,7 @@
 <br>
 
 <p align="center">
-<samp>「 One gateway to every model. 」</samp>
+<samp>「 Building programmatic access to things that weren't meant to have it. 」</samp>
 </p>
 
 ## Stats
